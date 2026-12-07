@@ -1,0 +1,34 @@
+{
+  "frames": 371,
+  "duration_s": 12.37,
+  "avg_people": 8.67,
+  "max_people": 16,
+  "peak_time_s": 9.733,
+  "max_cell_count": 3,
+  "high_density_frames_pct": 0.0,
+  "avg_density_people_per_m2": 0.0024,
+  "top_hotspot_cells": [
+    {
+      "rank": 1,
+      "row": 3,
+      "col": 4
+    },
+    {
+      "rank": 2,
+      "row": 3,
+      "col": 5
+    },
+    {
+      "rank": 3,
+      "row": 3,
+      "col": 3
+    }
+  ],
+  "outputs": {
+    "video": "crowd_output.mp4",
+    "log": "crowd_log.csv",
+    "cumulative_heatmap": "cumulative_heatmap.png",
+    "timeline": "count_timeline.png",
+    "summary": "summary.json"
+  }
+}
